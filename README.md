@@ -20,6 +20,13 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Design & Prototype
+
+The UI/UX design and interactive prototype for **Aurory** are hosted on Figma.
+
+- **[Design File (Inspect)](https://www.figma.com/design/HUx9uZKMusJ4OhncT3u6FR/Diary?node-id=0-1&t=ql2p1t958Ydfs8EF-1)**: For inspecting CSS, exporting assets, and checking layout specs.
+- **[Interactive Prototype](https://www.figma.com/proto/HUx9uZKMusJ4OhncT3u6FR/Diary?node-id=3-2&p=f&t=arTvUGoAaUrlFzkJ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A5&show-proto-sidebar=1)**: For viewing user flows and interactions.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
